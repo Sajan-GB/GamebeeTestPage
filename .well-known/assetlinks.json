@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gamebee.baseball",
+      "sha256_cert_fingerprints": ["BF:37:85:AD:A8:72:55:41:6C:0F:EF:12:80:8E:30:65:EE:48:15:45:F5:6F:0B:DF:76:C5:F7:0C:CB:53:43:46"]
+    }
+  }
+]
